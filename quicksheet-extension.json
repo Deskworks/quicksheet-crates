@@ -1,0 +1,8 @@
+{
+  "name": "crates",
+  "prefix": "crates",
+  "version": "1.0.0",
+  "description": "Rust crate lookup and search via crates.io. No API key required.",
+  "entry": "dotnet build --tl:false -nologo -v q QuickSheetCrates.csproj 1>&2 && dotnet run --no-build --project QuickSheetCrates.csproj",
+  "minProtocolVersion": 1
+}
